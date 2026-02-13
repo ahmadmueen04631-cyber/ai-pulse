@@ -1,0 +1,5 @@
+{
+  "name": "AI Pulse",
+  "description": "A cutting-edge AI news aggregator providing real-time updates on LLMs, robotics, and machine learning breakthroughs using Google Search grounding.",
+  "requestFramePermissions": []
+}
